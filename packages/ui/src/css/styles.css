@@ -1,0 +1,10 @@
+.vaqb-query { font-family: Arial, sans-serif; font-size: 14px; }
+.vaqb-builder { border: 1px solid #d0d7de; padding: 12px; border-radius: 8px; background: #fff; }
+.vaqb-group { border-left: 2px solid #7aa2f7; margin: 8px 0; padding-left: 8px; }
+.vaqb-group-header { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
+.vaqb-group-children { display: flex; flex-direction: column; gap: 6px; }
+.vaqb-rule { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.vaqb-node { background: #f8fafc; border-radius: 6px; padding: 6px; }
+.vaqb-drop-hint { display: block; height: 4px; }
+button { border: 1px solid #cbd5e1; background: #f8fafc; border-radius: 4px; padding: 4px 8px; cursor: pointer; }
+select, input { border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 6px; }

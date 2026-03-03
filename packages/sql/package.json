@@ -1,0 +1,23 @@
+{
+  "name": "@vue-awesome-query-builder/sql",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "echo 'no sql tests'",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'lint skipped'"
+  },
+  "dependencies": {
+    "@vue-awesome-query-builder/core": "workspace:*",
+    "node-sql-parser": "^5.3.8"
+  }
+}

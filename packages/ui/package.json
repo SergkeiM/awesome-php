@@ -1,0 +1,29 @@
+{
+  "name": "@vue-awesome-query-builder/ui",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./css/styles.css": "./src/css/styles.css"
+  },
+  "scripts": {
+    "build": "vue-tsc -p tsconfig.json && vite build",
+    "typecheck": "vue-tsc -p tsconfig.json --noEmit",
+    "test": "echo 'no ui tests'",
+    "lint": "echo 'lint skipped'"
+  },
+  "dependencies": {
+    "@vue-awesome-query-builder/core": "workspace:*",
+    "vue": "^3.5.12"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "vite": "^5.4.9",
+    "vue-tsc": "^2.1.8"
+  }
+}
